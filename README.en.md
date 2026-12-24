@@ -27,3 +27,9 @@ A curated collection of technical articles and official documentation for future
 ### [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 **Anthropic** · How to design evaluations for multi-step agent tasks and assess both the execution trace and the final outcome.
+
+## Semiconductor testing
+
+### [Generative and Agentic AI in Semiconductor Test: A Practical Guide](https://www.pdf.com/generative-and-agentic-ai-in-semiconductor-test/)
+
+**PDF Solutions** · Full interview. Questions 5–10 cover yield-loss investigation, failure analysis, test escape tracing, total cost of ownership, deployment risks, engineer oversight, and agent evaluation.

@@ -27,3 +27,9 @@
 ### [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 **Anthropic** · 为智能体的多步任务设计评估，检查执行过程和最终结果。
+
+## 半导体测试
+
+### [生成式 AI 与智能体 AI 在半导体测试领域的应用](https://www.pdf.com/zh/generative-and-agentic-ai-in-semiconductor-test/)
+
+**PDF Solutions** · 官网完整访谈。第 5 至 10 问与 2026 年 12 月 24 日发布的微信下篇主题对应，涵盖良率溯源、失效分析、测试漏检追踪、总拥有成本、部署风险、工程师职责和智能体评估。
