@@ -32,4 +32,7 @@ A curated collection of technical articles and official documentation for future
 
 ### [Generative and Agentic AI in Semiconductor Test: A Practical Guide](https://www.pdf.com/generative-and-agentic-ai-in-semiconductor-test/)
 
-**PDF Solutions** · Full interview. Questions 5–10 cover yield-loss investigation, failure analysis, test escape tracing, total cost of ownership, deployment risks, engineer oversight, and agent evaluation.
+**PDF Solutions** · Full interview, covering both parts of the company's WeChat series.
+
+- **Part 1 | AI fundamentals, test development, and production workflows** (2026-12-22, Q1–Q4). Explores the concepts and engineering requirements of generative and agentic AI, along with applications in test development, production test, and data analytics.
+- **Part 2 | Yield root-cause analysis, costs, risks, and evaluation** (2026-12-24, Q5–Q10). Covers yield-loss investigation, failure analysis, test escape tracing, total cost of ownership, deployment risks, engineer oversight, and agent evaluation.
